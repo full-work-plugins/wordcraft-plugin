@@ -1,7 +1,7 @@
 {
   "name": "wordcraft",
-  "version": "0.1.0-dev.20261111.1",
-  "url": "https://github.com/full-aigc-plugins/wordcraft-plugin/releases/download/v0.1.0-dev.20261019.1/wordcraft-runtime.tgz",
+  "version": "0.2.4-dev.20261227.1",
+  "url": "https://github.com/full-work-plugins/wordcraft-plugin/releases/download/v0.1.0-dev.20261019.1/wordcraft-runtime.tgz",
   "sha256": "dfc3bf965a51f49af65f68e9aa15dc1981a29b35ede29ebd138d63057c9eafaa",
   "files": {
     "adapter.mjs": "6468260ac7a1e09916f895037d62af72ca7f8c7f250434d10711e260cb9a8501",

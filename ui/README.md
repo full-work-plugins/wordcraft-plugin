@@ -49,7 +49,7 @@ stdio 负责 Agent 与插件通信，本地 HTTP 负责页面和同会话编辑�
 
 宿主与插件之间使用 **stdio MCP**；本地 HTTP 仅承载编辑器页面与页面桥接，不作为远程 MCP 服务。stdio 避免本地工具调用引入 HTTP MCP 服务，但整体编辑速度仍取决于引擎、素材和页面，不宣称未经测量的性能倍数。
 
-首次调用 `open_editor` / `open_browser_editor` 时查询本插件 `full-aigc-plugins/*-plugin` 的最新稳定增强发行，下载并校验完整 WASM/JS 包。增强包由锁定的 fork 或上游源码构建，保留 同会话 UI 线程命令与文件桥接；原版 Web ZIP 不会替换增强运行时。不会下载 CLI 或升级宿主插件。
+首次调用 `open_editor` / `open_browser_editor` 时查询本插件 `full-work-plugins/*-plugin` 的最新稳定增强发行，下载并校验完整 WASM/JS 包。增强包由锁定的 fork 或上游源码构建，保留 同会话 UI 线程命令与文件桥接；原版 Web ZIP 不会替换增强运行时。不会下载 CLI 或升级宿主插件。
 
 元数据请求超时 5 秒、归档下载超时 45 秒；HTTP 失败、缺少 SHA-256、摘要不符、异常 ZIP、工具输入契约变化或缓存损坏时使用内置版本。校验通过的下载缓存在 `~/.cache/full-aigc/editors`，可以用 `CRAFT_EDITOR_CACHE_DIR` 指定其他绝对目录。活动会话固定版本，重开页面不重新切换；缓存损坏会回退，不自动删除已有缓存。
 

@@ -5,23 +5,23 @@
       "name": "wordcraft",
       "source": {
         "source": "url",
-        "url": "https://github.com/full-aigc-plugins/wordcraft-plugin.git",
-        "ref": "v0.1.0-dev.20261111.1"
+        "url": "https://github.com/full-work-plugins/wordcraft-plugin.git",
+        "ref": "v0.2.4-dev.20261227.1"
       },
       "interface": {
-        "logo": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/wordcraft-plugin@v0.1.0-dev.20261111.1/assets/official-logo.png",
+        "logo": "https://cdn.jsdelivr.net/gh/full-work-plugins/wordcraft-plugin@v0.2.4-dev.20261227.1/assets/official-logo.png",
         "displayName": "WordCraft（文档写作）",
         "shortDescription": "Reports, minutes, quotes, proposals and resumes as editable documents"
       },
-      "version": "0.1.0-dev.20261111.1",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/wordcraft-plugin@v0.1.0-dev.20261111.1/assets/official-logo.png",
+      "version": "0.2.4-dev.20261227.1",
+      "icon": "https://cdn.jsdelivr.net/gh/full-work-plugins/wordcraft-plugin@v0.2.4-dev.20261227.1/assets/official-logo.png",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
       "category": "Productivity",
       "description": "Weekly reports, minutes, quotations, proposals, acceptance reports and resumes. Styles, TOC, page numbers and captions stay consistent.",
-      "line": "full-aigc",
+      "line": "full-work",
       "componentTypes": [
         "ui"
       ]

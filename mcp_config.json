@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "editor": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/ui/bootstrap.mjs"
+      ]
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "wordcraft",
-  "version": "0.1.0-dev.20261111.1",
+  "version": "0.2.4-dev.20261227.1",
   "description": "wordcraft 工作区编辑器与场景技能，本地开发候选。",
   "type": "module",
   "main": "lib/index.js",

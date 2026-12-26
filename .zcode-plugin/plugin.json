@@ -1,6 +1,6 @@
 {
   "name": "wordcraft",
-  "version": "0.1.0-dev.20261111.1",
+  "version": "0.2.4-dev.20261227.1",
   "description": "周报、纪要、报价、验收报告与简历：样式、目录、页码和题注保持一致，导出可编辑 Word。",
   "license": "Apache-2.0",
   "skills": "./skills/",
@@ -39,5 +39,9 @@
       }
     ]
   },
-  "commands": "commands"
+  "commands": "commands",
+  "description_i18n": {
+    "en": "WordCraft word processing in a ZCode panel, with workspace file opening and host-mediated exports.",
+    "zh-CN": "在 ZCode 面板中使用 WordCraft 进行文字处理，支持打开工作区文件和通过宿主保存导出。"
+  }
 }
