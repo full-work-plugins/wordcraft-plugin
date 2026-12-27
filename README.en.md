@@ -2,7 +2,7 @@
 
 > Draft, lay out, and deliver editable Word documents from an agent session. Keep real section structures, native tables, and page numbers, then reopen the file before handoff.
 
-**Version**: 0.2.4-dev.20261227.1 · **License**: Apache-2.0 · **Skills**: 16 · **MCP server**: 1
+**Version**: 0.2.4-dev.20261227.2 · **License**: Apache-2.0 · **Skills**: 16 · **MCP server**: 1
 
 [简体中文](README.md) · [Install](#installation) · [Quick start](#quick-start) · [Project layout](#project-layout)
 
@@ -210,4 +210,4 @@ Apache-2.0. See [LICENSE](LICENSE).
 
 ## Local plugin package
 
-Version `0.2.4-dev.20261227.1` tracks [ZCode 0.2.4](https://github.com/zai-org/zcode-plugins/tree/35fbf90512809331040e83ea07952b183cb78f8a/external_plugins/wordcraft). See `zcode.lock.json` for the source revision. Codex, ZCode, Kimi, Claude Code, Antigravity, Cursor, CodeBuddy, TRAE, Gemini CLI and DeepSeek Harness use the same skills. Test the local package separately from the published marketplace version.
+Version `0.2.4-dev.20261227.2` tracks [ZCode 0.2.4](https://github.com/zai-org/zcode-plugins/tree/35fbf90512809331040e83ea07952b183cb78f8a/external_plugins/wordcraft). See `zcode.lock.json` for the source revision. Codex, ZCode, Kimi, Claude Code, Antigravity, Cursor, CodeBuddy, TRAE, Gemini CLI and DeepSeek Harness use the same skills. Test the local package separately from the published marketplace version.

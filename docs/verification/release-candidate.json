@@ -1,7 +1,7 @@
 {
   "releaseStatus": "BLOCKED",
-  "currentVersion": "0.2.4-dev.20261227.1",
-  "releaseTag": "v0.2.4-dev.20261227.1",
+  "currentVersion": "0.2.4-dev.20261227.2",
+  "releaseTag": "v0.2.4-dev.20261227.2",
   "installableDevelopmentCandidate": true,
   "limitations": [
     "Full creative/domain and all-host UI acceptance remains incomplete.",

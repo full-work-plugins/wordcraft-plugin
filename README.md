@@ -2,7 +2,7 @@
 
 > 在智能体会话中起草、排版并交付可编辑的 Word 文档。保留章节结构、原生表格和页码，交付前重新打开核对。
 
-**版本**：0.2.4-dev.20261227.1 · **许可证**：Apache-2.0 · **技能**：16 个 · **MCP 服务**：1 个
+**版本**：0.2.4-dev.20261227.2 · **许可证**：Apache-2.0 · **技能**：16 个 · **MCP 服务**：1 个
 
 [English](README.en.md) · [安装](#安装) · [快速开始](#快速开始) · [项目结构](#项目结构)
 
@@ -210,4 +210,4 @@ Apache-2.0，见 [LICENSE](LICENSE)。
 
 ## 本地插件包
 
-当前源码版 `0.2.4-dev.20261227.1` 对齐 [ZCode 0.2.4](https://github.com/zai-org/zcode-plugins/tree/35fbf90512809331040e83ea07952b183cb78f8a/external_plugins/wordcraft)，提交与目录记录在 `zcode.lock.json`。Codex、ZCode、Kimi、Claude Code、Antigravity、Cursor、CodeBuddy、TRAE、Gemini CLI 和 DeepSeek Harness 共用本仓技能。市场安装命令获取已发布版，验证本次改动时请加载本地包。
+当前源码版 `0.2.4-dev.20261227.2` 对齐 [ZCode 0.2.4](https://github.com/zai-org/zcode-plugins/tree/35fbf90512809331040e83ea07952b183cb78f8a/external_plugins/wordcraft)，提交与目录记录在 `zcode.lock.json`。Codex、ZCode、Kimi、Claude Code、Antigravity、Cursor、CodeBuddy、TRAE、Gemini CLI 和 DeepSeek Harness 共用本仓技能。市场安装命令获取已发布版，验证本次改动时请加载本地包。

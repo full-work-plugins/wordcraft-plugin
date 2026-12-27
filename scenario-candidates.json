@@ -4,63 +4,63 @@
   "skills": [
     {
       "name": "wordcraft-editor",
-      "sha256": "1a2492416c341b0967a65dd8a66deb017b44bdef9e9bd0d8eec0ff6a7b16a5c3"
+      "sha256": "00be62639a48dd11b8f435d37c698f6712b47a5360e357494181b5acd45f59f1"
     },
     {
       "name": "wordcraft-business-proposal",
-      "sha256": "a68a9f8ec9013bf24ba319514a59abc13be892efc86eb754f32f6561c78e5399"
+      "sha256": "eb66497af2182a24d335c191db5c3ca49b04a34d9c229e0e59b64477bc78df0f"
     },
     {
       "name": "wordcraft-meeting-minutes",
-      "sha256": "15d5c27f8047e3ee5b2e6ad1fec0e2569eec23024d5e0fe90b98f76cde420806"
+      "sha256": "766c4d9daf0ff7763576a02ea7d52ba5c6a0539f5f33be7231d86be3e12c9178"
     },
     {
       "name": "wordcraft-research-report",
-      "sha256": "d8e0ef7ef455aaa0e93dd26c147aa12a43f7605749568c97e0f571714e792ace"
+      "sha256": "e6e03c8fa5873b2ec8c7d4492fbbb13441ce03f66c66917d29c7e4608f9125c7"
     },
     {
       "name": "wordcraft-resume-layout",
-      "sha256": "e14cce8984350b0f6058b72ce9a586f3dfd040e969317d7694fe1f5ad7f595b7"
+      "sha256": "253a2134d74726a5c6beff04d7e85787848d15e46803f7086a9d4c4fa9ba6c9b"
     },
     {
       "name": "wordcraft-document-style",
-      "sha256": "18bec47c9bd4a64156440397bad79e3401005fe1b34018ece01853f1310734b8"
+      "sha256": "4ce9f9ad795a8144a985eb1a5c5995013b7069ced58e13e0436c51b83d03cd1a"
     },
     {
       "name": "wordcraft-document-comparison",
-      "sha256": "5fda05dac8977c6f74ed7d837d6812f788901463fcf5e89d6b7d3dda3c59e00f"
+      "sha256": "89e2dda9ad1986df60f9c6cd9eb7fe05ec066ec1e305003cddf6d76467dfd92e"
     },
     {
       "name": "wordcraft-weekly-report",
-      "sha256": "38e77c6d0fd5ac3dae08329af1b22ce78b9dcb767c30d47c659a3d744bf9d6ce"
+      "sha256": "db84ac683b11e2f1ddfe21553972e20486a41b949201e031616ee862697f3d10"
     },
     {
       "name": "wordcraft-requirements-document",
-      "sha256": "2e5a8096b6362d29aeb851c5dde1de92c503734bb19dac9b98730c4ffa93cb44"
+      "sha256": "54562288eb5adc66cee6c45d530f480436a9a1ffa914a70cff8438e499b26cd4"
     },
     {
       "name": "wordcraft-acceptance-report",
-      "sha256": "1efcfc271ad42fad6c64db988884d0c179b4fb5067f20999174c674ba4bc8b91"
+      "sha256": "af069b55dfb372d3744069866a3cfb52f164e28cfd61f1208ca2a73176423737"
     },
     {
       "name": "wordcraft-business-letter",
-      "sha256": "f14b9b9f29c53b6a5c2a1896615f3689a3c1dd0dd30e119307592f0d2683a072"
+      "sha256": "6bedeca54c413c3c7db5c9122c5ce2650faf1b7a2ee029a49f02803691a1ef6c"
     },
     {
       "name": "wordcraft-toc-handbook",
-      "sha256": "8e9b4422699793eed1f1e551e8cc64681da49844e409edebeb56832e323fb9ec"
+      "sha256": "a0a1b1f5628be0c388c0360eae5fd7284ef288d2fb0829781c789dbe3f603a60"
     },
     {
       "name": "wordcraft-illustrated-guide",
-      "sha256": "8e32a5b0cffd724fa7a4041abce3563fc0684f14abbc381e762036a7ab9ee05d"
+      "sha256": "d530eafecf1bd05aa44fc2d6610080a81b303db3ff2fbf6e7d8377fb9e1b7fa6"
     },
     {
       "name": "wordcraft-landscape-appendix",
-      "sha256": "e9125ee4464f7e2ac94ad866b8654a0ecefd7b15389877cfbcc808b5e6e2592f"
+      "sha256": "13f99c97cfa4872d9ecbd88f88b4c20161e32bd9559f2840c04966cb05a7f934"
     },
     {
       "name": "wordcraft-quotation",
-      "sha256": "b117e66d85df4f3ec984a3a4a228d75fef56b7841b1a4892dd3210d42406764b"
+      "sha256": "711c5bf82ca9eaa94ca6733c35323a5615f40912a3068a3158fbd1b1827775f7"
     }
   ]
 }
